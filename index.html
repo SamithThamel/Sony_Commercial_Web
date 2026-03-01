@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sony WH-1000XM5 Engineering Odyssey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loading">
+        <div class="progress-bar-container">
+            <div id="progress-bar"></div>
+        </div>
+        <div class="loading-text" id="loading-text">Calibrating Silence <span class="dots"></span></div>
+    </div>
+
+    <!-- Top Navbar -->
+    <header class="main-nav">
+        <div class="nav-brand">SONY</div>
+        <div class="nav-product">WH-1000XM5</div>
+        <div class="nav-action"><a href="https://www.sony.com/en/" target="_blank">Pre-order</a></div>
+    </header>
+
+    <!-- Hero Title overlay -->
+    <div id="hero-title" class="hero-title">
+        <h2 class="hero-brand">THE MASTERY OF SILENCE</h2>
+        <h1 class="hero-product">SONY WH-1000XM5</h1>
+    </div>
+
+    <div class="canvas-container">
+        <!-- Optional radial glow behind canvas to give a premium depth -->
+        <div class="ambient-glow"></div>
+        <canvas id="hero-canvas"></canvas>
+    </div>
+
+    <div id="scroll-indicator" class="scroll-indicator">
+        <div class="mouse"></div>
+        <p>SCROLL TO EXPLORE</p>
+    </div>
+
+    <div class="scroll-content">
+        <!-- Beat A: 0-20% (The Arrival) -->
+        <section class="beat beat-a">
+            <div class="text-content center">
+                <div class="overline">The Arrival</div>
+                <h1>PRECISION IN SILENCE.</h1>
+                <p>The evolution of the world's leading noise cancellation, refined.</p>
+            </div>
+        </section>
+
+        <!-- Beat B: 25-45% (The Core) -->
+        <section class="beat beat-b">
+            <div class="text-content left">
+                <div class="overline">The Core</div>
+                <h1>DUAL PROCESSOR MAGIC.</h1>
+                <p>V1 and QN1 chips working in perfect harmony to seamlessly neutralize the world.</p>
+            </div>
+        </section>
+
+        <!-- Beat C: 50-70% (The Driver) -->
+        <section class="beat beat-c">
+            <div class="text-content right">
+                <div class="overline">The Driver</div>
+                <h1>ACOUSTIC ARTISTRY.</h1>
+                <p>40mm carbon fiber drivers engineered for breathtaking high-resolution clarity.</p>
+            </div>
+        </section>
+
+        <!-- Beat D: 75-95% (The Masterpiece) -->
+        <section class="beat beat-d">
+            <div class="text-content center">
+                <div class="overline">The Masterpiece</div>
+                <h1>SONY WH-1000XM5.</h1>
+                <p>Your world. Nothing else.</p>
+            </div>
+        </section>
+
+        <!-- Spacer to allow scrolling -->
+        <div class="spacer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
